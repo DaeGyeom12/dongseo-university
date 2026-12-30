@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>광고 차단 설정</title>
+  <style>
+    body { width: 300px; padding: 10px; }
+    input { width: 100%; margin-bottom: 10px; }
+    button { width: 100%; }
+    .keyword-item, .ad-item { display: flex; justify-content: space-between; margin: 5px 0; }
+    .delete-btn, .block-btn { width: auto; background: #ff4444; color: white; border: none; padding: 2px 5px; cursor: pointer; }
+    #adStatus { margin-top: 10px; font-size: 12px; }
+    #adList { max-height: 150px; overflow-y: auto; display: none; margin-top: 10px; }
+    #toggleAdList { width: auto; background: #007bff; color: white; padding: 2px 5px; }
+  </style>
+</head>
+<body>
+  <input type="text" id="keywordInput" placeholder="차단할 키워드 입력">
+  <button id="saveButton">저장</button>
+  <div id="keywordList"></div>
+  <div id="adStatus">현재 페이지 광고 상태: 로딩 중...</div>
+  <button id="toggleAdList">인식된 광고 더보기</button>
+  <div id="adList"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
