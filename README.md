@@ -19,7 +19,7 @@
 | 팀 | **헬리케리어** — 팀장 유대겸, 팀원 김승엽 · 백채림 · 이다운 |
 | 주제 | AI 기반 카메라 객체 인식률 비교 — 딥러닝(YOLOv5) vs 전통 비전(OpenCV) |
 | 핵심 결과 | 인식 성공률 96.2% (YOLOv5) vs 61.4% (OpenCV) · FPS 29.7(GPU) vs 31.5(CPU) · 3,000 프레임 테스트 |
-| 기술 스택 | Python 3.8, OpenCV 4.x (HSV 색공간 + Contour), YOLOv5 (Ultralytics), NVIDIA GPU |
+| 기술 스택 | Python 3.8, OpenCV 4.x (HSV 색공간 + 윤곽선), YOLOv5 (Ultralytics), NVIDIA GPU |
 
 - 동일한 해상 카메라 영상(1920×1080 @ 30fps, 부표 대상)으로 두 방식의 인식 성공률·검출 안정성·FPS·오검출/미검출을 정량 비교한 과제입니다.
 - 폴더
@@ -39,8 +39,8 @@
 | 참여기업 | ㈜제일PMC (수요기업) / 인타운 (IT 파트너) |
 | 팀 | **퐁당** — 고태희 · 백채림 · 유대겸 · 유덕현 · 정승원 |
 | 주제 | MCT 드릴가공 머신 센서 데이터 기반 공구 수명 예측모델 개발 |
-| 기술 스택 | 전류·가속도(진동) 센서, Fanuc Controller 연동, 산업용/Edge PC, 신호처리(고역통과필터, STFT, 피크/RMS/Crest factor), LSTM Autoencoder, Grafana 대시보드 |
-| 정량 성과 | RMSE 131.89 · MAE 47.26 · R² 0.9463 (발표자료 기준 / 결과보고서 Epoch 50: RMSE 147.81 · MAE 54.76 · R² 0.9263) |
+| 기술 스택 | 전류·가속도(진동) 센서, Fanuc 컨트롤러 연동, 산업용/엣지 PC, 신호처리(고역통과필터, STFT, 피크/RMS/파고율), LSTM Autoencoder, Grafana 대시보드 |
+| 정량 성과 | RMSE 131.89 · MAE 47.26 · R² 0.9463 (발표자료 기준 / 결과보고서 50에포크 기준: RMSE 147.81 · MAE 54.76 · R² 0.9263) |
 
 - 폴더
   - `(퐁당)_MCT_드릴가공_머신의_공구수명_예측모델_개발.pptx` — 최종 발표자료 (메타데이터 제거·재압축, 약 24.7MB)
